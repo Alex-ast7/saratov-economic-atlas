@@ -1,0 +1,31 @@
+{
+  "organizations": 1234,
+  "osm_facilities": 8514,
+  "vacancies": 7360,
+  "vacancy_locations": 7360,
+  "vacancies_with_mappable_source_coordinates": 7137,
+  "vacancies_without_mappable_coordinates": 223,
+  "location_coordinate_statuses": {
+    "source_unverified": 7137,
+    "missing": 220,
+    "outside_region_bbox": 3
+  },
+  "osm_categories": {
+    "food_services": 1022,
+    "bank": 237,
+    "retail": 6454,
+    "services": 414,
+    "atm": 311,
+    "production": 76
+  },
+  "osm_named_facilities": 6969,
+  "candidate_links_needing_review": 309,
+  "confirmed_facility_links": 0,
+  "vacancy_salary_missing_both": 0,
+  "vacancy_salary_nonpositive": 52,
+  "vacancy_salary_inverted_ranges": 41,
+  "duplicate_versions_removed": 14,
+  "rejected_records": 0,
+  "organization_identity": "employers_from_vacancies_not_complete_business_register",
+  "salary_metric": "raw_offer_bounds_not_actual_average_wages"
+}

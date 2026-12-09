@@ -1,0 +1,331 @@
+{
+  "version": "1.0",
+  "title": "Экономический атлас Саратовской области",
+  "constraints": {
+    "scope": "Один регион",
+    "region": "Саратовская область",
+    "review_focus": [
+      "Саратов",
+      "Энгельс"
+    ]
+  },
+  "goal": "Показать общую экономическую картину региона на проверяемых данных с подробно проработанными предприятиями и рынком труда.",
+  "navigation": [
+    {
+      "id": "overview",
+      "label": "Обзор области",
+      "content": [
+        "Краткое описание области",
+        "Шесть официальных показателей с периодами и единицами",
+        "Карта",
+        "Обзор работодателей и вакансий"
+      ],
+      "data": [
+        "Официальные показатели области",
+        "Периоды и единицы",
+        "Источники"
+      ],
+      "sources": [
+        "cbr",
+        "osm",
+        "jobs"
+      ],
+      "filters": "Город и поисковый запрос для каталогов; официальные областные показатели сохраняют свой период"
+    },
+    {
+      "id": "map",
+      "label": "Карта и предприятия",
+      "content": [
+        "Карта объектов OSM и указанных мест работы",
+        "Каталоги объектов и работодателей",
+        "Поиск и категории",
+        "Карточки объектов, работодателей и вакансий"
+      ],
+      "data": [
+        "OSM id и теги",
+        "Название и тип",
+        "Координаты и их происхождение",
+        "Адрес",
+        "Идентификатор организации, ИНН при наличии",
+        "Источники и снимки"
+      ],
+      "sources": [
+        "osm",
+        "jobs"
+      ],
+      "filters": "Город, поисковый запрос, категория объекта"
+    },
+    {
+      "id": "labor",
+      "label": "Рынок труда",
+      "content": [
+        "Таблица вакансий",
+        "Количество объявлений и работодателей",
+        "Профессии и города",
+        "Зарплатные предложения",
+        "Условия работы",
+        "3–4 аналитических представления"
+      ],
+      "data": [
+        "source + vacancy id",
+        "ИНН/ОГРН и название работодателя",
+        "Все места работы",
+        "Зарплатные поля и единицы",
+        "График, занятость, требования",
+        "Число рабочих мест",
+        "Даты создания и изменения",
+        "URL",
+        "Координаты и статус их точности"
+      ],
+      "sources": [
+        "jobs"
+      ],
+      "filters": "Город, работодатель, категория, наличие зарплаты; опыт и занятость при качественных полях"
+    },
+    {
+      "id": "budget",
+      "label": "Бюджет",
+      "content": [
+        "Доходы",
+        "Расходы",
+        "Баланс",
+        "3–5 направлений расходов",
+        "Таблица и источник"
+      ],
+      "data": [
+        "Уровень бюджета",
+        "Год и отчетный период",
+        "План или исполнение",
+        "Код и название статьи",
+        "Значение и единица",
+        "Источник"
+      ],
+      "sources": [
+        "budget"
+      ],
+      "filters": "Переключение доходов и расходов, раскрытие подразделов; данные областного бюджета за 2025 год"
+    },
+    {
+      "id": "investments",
+      "label": "Инвестиции",
+      "content": [
+        "Каталог проектов",
+        "Инвестор",
+        "Территория",
+        "Статус и сроки",
+        "Заявленные рабочие места",
+        "Источник"
+      ],
+      "data": [
+        "Идентификатор проекта",
+        "Инвестор",
+        "Место реализации",
+        "Статус из источника",
+        "Начало и плановое завершение",
+        "Плановые показатели",
+        "Дата и ссылка",
+        "Проверка дублей"
+      ],
+      "sources": [
+        "invest_register"
+      ],
+      "filters": "Территория, поисковый запрос; сортировка по реестру, срокам и плану рабочих мест"
+    },
+    {
+      "id": "sources",
+      "label": "Данные и методика",
+      "content": [
+        "Использованные источники",
+        "Периоды и территории",
+        "Полнота",
+        "Ограничения",
+        "Определения показателей",
+        "Скачивание данных"
+      ],
+      "data": [
+        "Каталог источников",
+        "Метаданные снимков",
+        "Отчеты о проверках"
+      ],
+      "sources": [
+        "Все фактически подключенные источники"
+      ],
+      "filters": "Без фильтров"
+    }
+  ],
+  "entities": {
+    "territory": [
+      "id",
+      "name",
+      "type",
+      "parent_id",
+      "boundary_version",
+      "oktmo_optional",
+      "geometry_optional"
+    ],
+    "organization": [
+      "id",
+      "name",
+      "inn_optional",
+      "ogrn_optional",
+      "activity_optional",
+      "source_refs"
+    ],
+    "facility": [
+      "id",
+      "organization_id_optional",
+      "osm_type_optional",
+      "osm_id_optional",
+      "name",
+      "object_type",
+      "address",
+      "lat_optional",
+      "lon_optional",
+      "geolocation_status",
+      "territory_id_optional",
+      "source_refs"
+    ],
+    "vacancy": [
+      "id",
+      "source_id",
+      "source_record_id",
+      "employer_id_optional",
+      "employer_name",
+      "job_name",
+      "salary_min_optional",
+      "salary_max_optional",
+      "currency_optional",
+      "salary_basis_optional",
+      "work_places_optional",
+      "employment_optional",
+      "schedule_optional",
+      "requirements_optional",
+      "created_at_optional",
+      "modified_at_optional",
+      "source_url",
+      "snapshot_id"
+    ],
+    "vacancy_location": [
+      "id",
+      "vacancy_id",
+      "facility_id_optional",
+      "address",
+      "lat_optional",
+      "lon_optional",
+      "geolocation_status",
+      "territory_id_optional",
+      "match_status",
+      "match_evidence_optional"
+    ],
+    "indicator_observation": [
+      "id",
+      "indicator_code",
+      "territory_id",
+      "period",
+      "unit",
+      "value",
+      "methodology_optional",
+      "source_id",
+      "source_url",
+      "snapshot_id"
+    ],
+    "budget_observation": [
+      "id",
+      "territory_id",
+      "budget_level",
+      "period",
+      "plan_or_actual",
+      "classification_code_optional",
+      "article",
+      "unit",
+      "value",
+      "source_url",
+      "snapshot_id"
+    ],
+    "investment_project": [
+      "id",
+      "name",
+      "investor",
+      "territory_id_optional",
+      "location_text",
+      "status",
+      "start_year_optional",
+      "planned_end_year_optional",
+      "planned_jobs_optional",
+      "investment_amount_optional",
+      "investment_unit_optional",
+      "source_url",
+      "snapshot_id"
+    ],
+    "source": [
+      "id",
+      "name",
+      "url",
+      "verification_status",
+      "coverage",
+      "limitations",
+      "usage_terms_optional"
+    ],
+    "snapshot": [
+      "id",
+      "source_id",
+      "retrieved_at",
+      "source_period_optional",
+      "records_received",
+      "reported_total_optional",
+      "completeness",
+      "errors"
+    ]
+  },
+  "architecture": {
+    "frontend": "Статическое веб-приложение HTML/CSS/JavaScript; интерактивная карта; JSON и GeoJSON",
+    "data_preparation": "Локальные Python-скрипты; исходные ответы отдельно от подготовленных наборов",
+    "hosting": "Готовая статическая сборка site/dist пригодна для локального HTTP-сервера или статического хостинга",
+    "updates": "update_data.py запускает сбор и подготовку; run.py собирает и открывает сайт без запроса новых данных",
+    "data_directories": {
+      "raw": "data/raw",
+      "processed": "data/processed",
+      "site": "site",
+      "scripts": "scripts",
+      "checks": "data/checks"
+    }
+  },
+  "quality_rules": [
+    "Нет придуманных чисел и карточек, выдаваемых за реальные.",
+    "Период показателя отделен от даты получения.",
+    "Областные показатели не пересчитываются фильтром города без муниципальных данных.",
+    "Организация и физическая площадка различаются.",
+    "Неподтвержденные связи не показываются как установленные.",
+    "Вакансии без координат сохраняются в общей таблице.",
+    "Ноль и отсутствие данных различаются.",
+    "Число объявлений не равно числу рабочих мест и полной занятости экономики.",
+    "Зарплатные предложения не называются фактической средней зарплатой региона.",
+    "Плановые инвестиционные показатели не выдаются за факт.",
+    "Факт наличия источника в каталоге не означает его подключения.",
+    "Исторические графики требуют нескольких сопоставимых периодов."
+  ],
+  "deferred": [
+    "Любой регион по кнопке",
+    "Полные паспорта всех муниципалитетов",
+    "Автоматическое расписание обновлений",
+    "Полный сбор Telegram",
+    "HeadHunter",
+    "Массовая финансовая отчетность компаний",
+    "Прогнозирование",
+    "Транспортные маршруты и логистика",
+    "Административная панель",
+    "Регистрация пользователей"
+  ],
+  "current_status": "Работают все шесть разделов: обзор с шестью официальными показателями, карта и каталоги, рынок труда, фактический областной бюджет 2025 года и 239 инвестиционных проектов реестра III квартала 2026 года. Сохраняются ограничения источников и неподтвержденные межисточниковые связи.",
+  "latest_dataset": {
+    "id": "saratov-20261208T191441Z",
+    "public_manifest": "site/data/manifest.json",
+    "report": "docs/FIRST_DATASET.md",
+    "jobs_completeness": "partial"
+  },
+  "latest_economy_dataset": {
+    "id": "economy-20261208T195425Z",
+    "manifest": "site/data/economy/manifest.json",
+    "report": "docs/ECONOMY_DATA.md"
+  }
+}

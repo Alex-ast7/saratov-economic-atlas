@@ -1,0 +1,27 @@
+{
+  "id": "economy-20261208T195425Z",
+  "built_at": "2026-12-08T19:54:26+00:00",
+  "files": {
+    "economy.json": {
+      "path": "economy-20261208T195425Z/economy.json",
+      "sha256": "a8f2dae565930b7fa0e7e10e10eff5fdf86a8f17be0f20fcc1549eefff5aadbc",
+      "bytes": 776874
+    },
+    "budget_2025.json": {
+      "path": "economy-20261208T195425Z/budget_2025.json",
+      "sha256": "dade9bb677bb2a8bf6c960ce7e0445f6ec434b7b08cc0540a702e6f7380de759",
+      "bytes": 481526
+    },
+    "investment_projects.json": {
+      "path": "economy-20261208T195425Z/investment_projects.json",
+      "sha256": "1167bc487ef152ae375f8bbcc9bef01e242851df2b86893e2acf49545b3eb106",
+      "bytes": 265182
+    },
+    "regional_indicators.json": {
+      "path": "economy-20261208T195425Z/regional_indicators.json",
+      "sha256": "139a472d71e918249cbb3fc89ffc7f1afc4b7256c28aab00dbb7756141a5b005",
+      "bytes": 3980
+    }
+  },
+  "raw_manifest": "data/raw/economy/2026-12-08-v1/manifest.json"
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Сбор, обработка и представление данных атласа</title>
+  <desc id="desc">API Работы России, OpenStreetMap и официальные документы сохраняются отдельно. Python обрабатывает и проверяет наборы. Версионные JSON и GeoJSON с манифестами поступают в сборку сайта.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#7293dd"/></marker>
+    <style>text{font-family:Arial,Helvetica,sans-serif;text-anchor:middle;fill:#1b2e58}.title{font-size:27px;font-weight:700}.label{font-size:23px}.detail{font-size:21px;fill:#526684}.white{fill:#fff}.arrow{fill:none;stroke:#7293dd;stroke-width:3;marker-end:url(#arrow)}.box{fill:#fff;stroke:#dce5f6;stroke-width:2}</style>
+  </defs>
+  <rect width="1200" height="860" rx="24" fill="#f5f8ff"/>
+  <rect x="32" y="24" width="360" height="128" rx="16" fill="#2149b9"/>
+  <rect x="420" y="24" width="360" height="128" rx="16" fill="#315bc8"/>
+  <rect x="808" y="24" width="360" height="128" rx="16" fill="#172f72"/>
+  <text x="212" y="77" class="title white">Работа России</text><text x="212" y="115" class="label white">Открытый API</text>
+  <text x="600" y="77" class="title white">OpenStreetMap</text><text x="600" y="115" class="label white">Overpass · RU-SAR</text>
+  <text x="988" y="65" class="title white">Официальные источники</text><text x="988" y="104" class="detail white">Минфин · Банк России</text><text x="988" y="132" class="detail white">Инвестиционный портал</text>
+  <path d="M212 152V205" class="arrow"/><path d="M600 152V205" class="arrow"/><path d="M988 152V205" class="arrow"/>
+  <rect x="32" y="216" width="360" height="88" rx="14" class="box"/><rect x="420" y="216" width="360" height="88" rx="14" class="box"/><rect x="808" y="216" width="360" height="88" rx="14" class="box"/>
+  <text x="212" y="252" class="label">Страницы JSON</text><text x="212" y="282" class="detail">Вакансии и работодатели</text>
+  <text x="600" y="252" class="label">Объекты и теги OSM</text><text x="600" y="282" class="detail">Названия и координаты</text>
+  <text x="988" y="252" class="label">HTML · DOC/DOCX · XLSX</text><text x="988" y="282" class="detail">Показатели, бюджет, проекты</text>
+  <path d="M212 304V345" class="arrow"/><path d="M600 304V345" class="arrow"/><path d="M988 304V345" class="arrow"/>
+  <rect x="32" y="356" width="1136" height="180" rx="18" fill="#e9f0ff" stroke="#cddbf9" stroke-width="2"/>
+  <text x="600" y="402" class="title">Python · обработка и проверки</text>
+  <path d="M405 429V512M794 429V512" stroke="#c9d7f2" stroke-width="2"/>
+  <text x="212" y="459" class="label">Записи и связи</text><text x="212" y="495" class="detail">Повторы · ИНН · зарплаты</text>
+  <text x="600" y="459" class="label">Категории и геометрия</text><text x="600" y="495" class="detail">Теги · адреса · координаты</text>
+  <text x="988" y="459" class="label">Табличные показатели</text><text x="988" y="495" class="detail">Копейки · периоды · планы</text>
+  <path d="M212 536V563H600V577M988 536V563H600M600 536V577" class="arrow"/>
+  <rect x="180" y="588" width="840" height="96" rx="16" fill="#fff" stroke="#b8cafa" stroke-width="2"/>
+  <text x="600" y="628" class="title">Версионные наборы JSON / GeoJSON</text><text x="600" y="660" class="detail">Файлы данных · манифесты</text>
+  <path d="M600 684V725" class="arrow"/>
+  <rect x="180" y="736" width="840" height="96" rx="16" fill="#2149b9"/>
+  <text x="600" y="776" class="title white">Сайт · карта, каталоги и аналитика</text><text x="600" y="808" class="detail white">Сборка Node.js → HTML / CSS / JavaScript → браузер</text>
+</svg>

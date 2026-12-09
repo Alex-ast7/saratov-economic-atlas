@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "description": "Справочник форматов. Исполняемые проверки целостности находятся в saratov_atlas.build.validate и scripts/validate_dataset.py.",
+  "encoding": "UTF-8",
+  "missing_value": null,
+  "dataset_entry_point": "site/data/manifest.json",
+  "public_file_resolution": "data_manifest.files[filename].path относительно site/data/",
+  "entities": {
+    "organization": {"file": "organizations.json", "primary_key": "id", "identity": "ИНН с проверенной контрольной суммой либо идентификатор работодателя источника", "required": ["id", "name", "inn", "aliases", "source_company_ids", "source_id", "snapshot_id"]},
+    "facility": {"file": "facilities.json", "primary_key": "id", "identity": "osm:тип:идентификатор", "required": ["id", "organization_id", "name", "object_type", "osm_type", "osm_id", "lat", "lon", "coordinate_status", "coordinate_method", "source_url", "source_id", "snapshot_id"]},
+    "vacancy": {"file": "vacancies.json", "primary_key": "id", "foreign_keys": {"organization_id": "organization.id"}, "required": ["id", "source_record_id", "organization_id", "job_name", "salary_min", "salary_max", "currency", "work_places", "employment", "schedule", "source_url", "created_at", "modified_at", "source_id", "snapshot_id"]},
+    "vacancy_location": {"file": "vacancy_locations.json", "primary_key": "id", "foreign_keys": {"vacancy_id": "vacancy.id", "organization_id": "organization.id", "facility_id": "facility.id либо null"}, "required": ["id", "vacancy_id", "organization_id", "facility_id", "address", "lat", "lon", "coordinate_status", "match_status", "source_id", "snapshot_id"]},
+    "candidate": {"file": "match_candidates.json", "foreign_keys": {"location_id": "vacancy_location.id", "facility_id": "facility.id"}, "required": ["location_id", "facility_id", "distance_m", "evidence", "status", "automatic_confirmation"], "allowed_status": ["needs_review"], "automatic_confirmation": false}
+  },
+  "coordinate_statuses": ["source_unverified", "missing", "invalid", "outside_region_bbox"],
+  "future_modules": ["indicator_observation", "budget_observation", "investment_project", "economic_event"],
+  "interpretation_rules": ["Количество объявлений не равно числу рабочих мест", "Организации из вакансий не являются полным реестром бизнеса", "Кандидаты межисточниковых связей не считаются подтвержденными", "Границы зарплатного предложения не являются фактической средней зарплатой", "Контрольный прямоугольник не подтверждает точность координат или муниципальную принадлежность"]
+}

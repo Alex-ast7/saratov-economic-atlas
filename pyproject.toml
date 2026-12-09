@@ -1,0 +1,7 @@
+[project]
+name = "saratov-economic-atlas"
+version = "0.1.0"
+description = "Reproducible data preparation for the Saratov economic atlas"
+requires-python = ">=3.12"
+dependencies = ["requests>=2.32,<3", "osmium>=4.3,<5", "shapely>=2.1,<3"]
+

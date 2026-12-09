@@ -1,0 +1,846 @@
+[
+  {
+    "id": "org:inn:7718620740",
+    "name": "МАГНИТ, Розничная сеть",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "7718620740",
+    "inn_raw": "7718620740",
+    "inn_status": "checksum_valid",
+    "ogrn": "1067761906805",
+    "aliases": [
+      "FIX PRICE",
+      "Альфа Центр Здоровья",
+      "Банк ВТБ (ПАО)",
+      "Европлан",
+      "МАГНИТ, Розничная сеть",
+      "МСУ 1",
+      "МТС",
+      "Ренессанс Банк",
+      "Россельхозбанк",
+      "СБЕР",
+      "ТЕВА"
+    ],
+    "source_company_ids": [
+      "7226c750-02f1-11eb-8600-bfd13399602c"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/7226c750-02f1-11eb-8600-bfd13399602c"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 733,
+    "reported_location_count": 733
+  },
+  {
+    "id": "org:inn:7702319337",
+    "name": "Пятёрочка",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "7702319337",
+    "inn_raw": "7702319337",
+    "inn_status": "checksum_valid",
+    "ogrn": "1027700404797",
+    "aliases": [
+      "\"БЭСТ ПРАЙС\" / Fix Price",
+      "\"ФНКЦ КМиБ\" - МСЧ № 9",
+      "JOBCART.RU",
+      "Банк ВТБ",
+      "ГК Русагро",
+      "Группа \"М. Видео-Эльдорадо\"",
+      "ДОНБАССТОРГ",
+      "Интер РАО Управление сервисами",
+      "Косовский Виталий Владиславович",
+      "Плутон",
+      "Пятёрочка",
+      "Российские железные дороги",
+      "САРАТОВПРОЕКТ",
+      "СДС",
+      "Стройфинторг",
+      "ФСО",
+      "ЭЛИТНЫЙ БУХГАЛТЕРСКИЙ СЕРВИС"
+    ],
+    "source_company_ids": [
+      "1027700404797"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1027700404797"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 527,
+    "reported_location_count": 527
+  },
+  {
+    "id": "org:inn:6450925977",
+    "name": "ФИЛИАЛ ПУБЛИЧНОГО АКЦИОНЕРНОГО ОБЩЕСТВА \"РОССЕТИ ВОЛГА\"-\"САРАТОВСКИЕ РАСПРЕДЕЛИТЕЛЬНЫЕ СЕТИ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6450925977",
+    "inn_raw": "6450925977",
+    "inn_status": "checksum_valid",
+    "ogrn": "1076450006280",
+    "aliases": [
+      "ПАО \"РОССЕТИ ВОЛГА\"",
+      "ФИЛИАЛ ПУБЛИЧНОГО АКЦИОНЕРНОГО ОБЩЕСТВА \"РОССЕТИ ВОЛГА\"-\"САРАТОВСКИЕ РАСПРЕДЕЛИТЕЛЬНЫЕ СЕТИ\""
+    ],
+    "source_company_ids": [
+      "684ccbc0-7821-11ec-833e-4febb26dc4ec",
+      "1076450006280"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/684ccbc0-7821-11ec-833e-4febb26dc4ec",
+      "https://trudvsem.ru/company/1076450006280"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 124,
+    "reported_location_count": 124
+  },
+  {
+    "id": "org:inn:7724490000",
+    "name": "УФПС САРАТОВСКОЙ ОБЛАСТИ",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "7724490000",
+    "inn_raw": "7724490000",
+    "inn_status": "checksum_valid",
+    "ogrn": "1197746000000",
+    "aliases": [
+      "УФПС САРАТОВСКОЙ ОБЛАСТИ"
+    ],
+    "source_company_ids": [
+      "6504f510-632b-11ec-83c4-4febb26dc4ec"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/6504f510-632b-11ec-83c4-4febb26dc4ec"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 105,
+    "reported_location_count": 105
+  },
+  {
+    "id": "org:inn:6454002828",
+    "name": "ПАО \"ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ САРАТОВСКАЯ ОБЛАСТЬ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6454002828",
+    "inn_raw": "6454002828",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026403350710",
+    "aliases": [
+      "ПАО \"ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ САРАТОВСКАЯ ОБЛАСТЬ\""
+    ],
+    "source_company_ids": [
+      "1026403350710"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026403350710"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 86,
+    "reported_location_count": 86
+  },
+  {
+    "id": "org:inn:7709969870",
+    "name": "ОАО Российские железные дороги",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "7709969870",
+    "inn_raw": "7709969870",
+    "inn_status": "checksum_valid",
+    "ogrn": "5147746474134",
+    "aliases": [
+      "ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ АЛЕКСЕЕВ СЕРГЕЙ АЛЕКСАНДРОВИЧ",
+      "ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ ПОНОМАРЕВА ЕЛЕНА СЕРГЕЕВНА",
+      "ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ СЛЕЗИН ДЕНИС ВАЛЕРЬЕВИЧ",
+      "ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ ТКАЧЕВА АНДЖЕЛИНА СВЕТОСЛАВНА",
+      "ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ ЧЕРКАСОВА АННА ЕВГЕНЬЕВНА",
+      "ИП Алиев Руслан Чингизович",
+      "ОАО Российские железные дороги",
+      "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ДЕЗСНАБ РЕГИОН\"",
+      "ООО \"Джейкет.ру\"",
+      "ООО \"Джобкарт\"",
+      "ООО \"Экспо М\"",
+      "ООО \"Яндекс Крауд\""
+    ],
+    "source_company_ids": [
+      "5147746474134"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/5147746474134"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 82,
+    "reported_location_count": 82
+  },
+  {
+    "id": "org:inn:6451114530",
+    "name": "АО \"САРАТОВГАЗ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6451114530",
+    "inn_raw": "6451114530",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026402484591",
+    "aliases": [
+      "АО \"САРАТОВГАЗ\""
+    ],
+    "source_company_ids": [
+      "1026402484591"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026402484591"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 67,
+    "reported_location_count": 67
+  },
+  {
+    "id": "org:inn:6439024400",
+    "name": "ГУЗ СО \"БГКБ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6439024400",
+    "inn_raw": "6439024400",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401404270",
+    "aliases": [
+      "ГУЗ СО \"БГКБ\""
+    ],
+    "source_company_ids": [
+      "1026401404270"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401404270"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 61,
+    "reported_location_count": 61
+  },
+  {
+    "id": "org:inn:6454038461",
+    "name": "Вольские городские электрические сети",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6454038461",
+    "inn_raw": "6454038461",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026403342162",
+    "aliases": [
+      "АО \"ОБЛКОММУНЭНЕРГО\"",
+      "АРКАДАКСКИЕ ГОРОДСКИЕ ЭЛЕКТРИЧЕСКИЕ СЕТИ",
+      "Аткарские городские электрические сети",
+      "Балаковские городские электрические сети",
+      "Балашовские межрайоные электрические сети",
+      "Вольские городские электрические сети",
+      "Ершовские межрайонные электрические сети",
+      "Калининское отделение Балашовских МЭС",
+      "Красноармейские городские электрические сети",
+      "Краснокутское отделение Энгельсские МЭС",
+      "Марксовские городские электрические сети",
+      "Озинские межрайонные электрические сети",
+      "Петровские городские электрические сети",
+      "Пугачевские ГЭС",
+      "Ровенское отделение Энгельсские МЭС",
+      "Филиал предприятие \"Энергоремонт\"",
+      "Хвалынские ГЭС"
+    ],
+    "source_company_ids": [
+      "9522dca0-54ad-11ef-861a-cb26dff57dd7",
+      "024e9f90-5bb5-11ef-8bb8-bb4c34bddc95",
+      "fe0cc350-5626-11ef-861a-cb26dff57dd7",
+      "6d6b8f20-5568-11ef-861a-cb26dff57dd7",
+      "5e4c9610-53dd-11ef-861a-cb26dff57dd7",
+      "d56ead80-555b-11ef-87f1-d549be31d974",
+      "939b3030-5958-11ef-8ab6-d549be31d974",
+      "8a512080-5489-11ef-861a-cb26dff57dd7",
+      "0fd86f90-5572-11ef-87f1-d549be31d974",
+      "77aa7870-548c-11ef-87f1-d549be31d974",
+      "7cb7f800-613f-11ef-b12c-cb26dff57dd7",
+      "843f5b00-5eb9-11ef-ba43-29eee561bb17",
+      "9c1f6b20-54a0-11ef-9932-e7d0d2cf29b1",
+      "cc911b40-556e-11ef-87f1-d549be31d974",
+      "c6c0f840-5e60-11ed-a546-05dc90903fb8",
+      "fde63230-54aa-11ef-87f1-d549be31d974",
+      "7cf8e720-5492-11ef-87f1-d549be31d974"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/9522dca0-54ad-11ef-861a-cb26dff57dd7",
+      "https://trudvsem.ru/company/024e9f90-5bb5-11ef-8bb8-bb4c34bddc95",
+      "https://trudvsem.ru/company/fe0cc350-5626-11ef-861a-cb26dff57dd7",
+      "https://trudvsem.ru/company/6d6b8f20-5568-11ef-861a-cb26dff57dd7",
+      "https://trudvsem.ru/company/5e4c9610-53dd-11ef-861a-cb26dff57dd7",
+      "https://trudvsem.ru/company/d56ead80-555b-11ef-87f1-d549be31d974",
+      "https://trudvsem.ru/company/939b3030-5958-11ef-8ab6-d549be31d974",
+      "https://trudvsem.ru/company/8a512080-5489-11ef-861a-cb26dff57dd7",
+      "https://trudvsem.ru/company/0fd86f90-5572-11ef-87f1-d549be31d974",
+      "https://trudvsem.ru/company/77aa7870-548c-11ef-87f1-d549be31d974",
+      "https://trudvsem.ru/company/7cb7f800-613f-11ef-b12c-cb26dff57dd7",
+      "https://trudvsem.ru/company/843f5b00-5eb9-11ef-ba43-29eee561bb17",
+      "https://trudvsem.ru/company/9c1f6b20-54a0-11ef-9932-e7d0d2cf29b1",
+      "https://trudvsem.ru/company/cc911b40-556e-11ef-87f1-d549be31d974",
+      "https://trudvsem.ru/company/c6c0f840-5e60-11ed-a546-05dc90903fb8",
+      "https://trudvsem.ru/company/fde63230-54aa-11ef-87f1-d549be31d974",
+      "https://trudvsem.ru/company/7cf8e720-5492-11ef-87f1-d549be31d974"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 59,
+    "reported_location_count": 59
+  },
+  {
+    "id": "org:inn:6439010895",
+    "name": "АО \"БРТ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6439010895",
+    "inn_raw": "6439010895",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401401410",
+    "aliases": [
+      "АО \"БРТ\""
+    ],
+    "source_company_ids": [
+      "1026401401410"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401401410"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 52,
+    "reported_location_count": 52
+  },
+  {
+    "id": "org:inn:6451115608",
+    "name": "ГУЗ \"ОКПБ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6451115608",
+    "inn_raw": "6451115608",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026402492544",
+    "aliases": [
+      "ГУЗ \"ОКПБ\""
+    ],
+    "source_company_ids": [
+      "1026402492544"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026402492544"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 50,
+    "reported_location_count": 50
+  },
+  {
+    "id": "org:inn:6454028569",
+    "name": "ГУЗ \"ОБЛАСТНАЯ КЛИНИЧЕСКАЯ БОЛЬНИЦА\" ИЛИ ГУЗ \"ОКБ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6454028569",
+    "inn_raw": "6454028569",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026403363502",
+    "aliases": [
+      "ГУЗ \"ОБЛАСТНАЯ КЛИНИЧЕСКАЯ БОЛЬНИЦА\" ИЛИ ГУЗ \"ОКБ\""
+    ],
+    "source_company_ids": [
+      "1026403363502"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026403363502"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 49,
+    "reported_location_count": 49
+  },
+  {
+    "id": "org:inn:6439024425",
+    "name": "ГУЗ СО \"БРП\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6439024425",
+    "inn_raw": "6439024425",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401415127",
+    "aliases": [
+      "ГУЗ СО \"БРП\""
+    ],
+    "source_company_ids": [
+      "1026401415127"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401415127"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 44,
+    "reported_location_count": 44
+  },
+  {
+    "id": "org:inn:6449008422",
+    "name": "ГУЗ \"ЭГП № 1\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6449008422",
+    "inn_raw": "6449008422",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401985884",
+    "aliases": [
+      "ГУЗ \"ЭГП № 1\""
+    ],
+    "source_company_ids": [
+      "1026401985884"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401985884"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 44,
+    "reported_location_count": 44
+  },
+  {
+    "id": "org:inn:6451104638",
+    "name": "АО \"ЕПК САРАТОВ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6451104638",
+    "inn_raw": "6451104638",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026402484250",
+    "aliases": [
+      "АО \"ЕПК САРАТОВ\""
+    ],
+    "source_company_ids": [
+      "1026402484250"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026402484250"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 44,
+    "reported_location_count": 44
+  },
+  {
+    "id": "org:inn:7717133960",
+    "name": "Саратовский филиал ПАО НК \"РуссНефть\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "7717133960",
+    "inn_raw": "7717133960",
+    "inn_status": "checksum_valid",
+    "ogrn": "1027717003467",
+    "aliases": [
+      "Саратовский филиал ПАО НК \"РуссНефть\""
+    ],
+    "source_company_ids": [
+      "5ab9e930-51b0-11ec-90cb-57fc951f3846"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/5ab9e930-51b0-11ec-90cb-57fc951f3846"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 44,
+    "reported_location_count": 44
+  },
+  {
+    "id": "org:inn:6451114900",
+    "name": "ПАО \"САРАТОВСКИЙ НПЗ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6451114900",
+    "inn_raw": "6451114900",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026402483810",
+    "aliases": [
+      "ПАО \"САРАТОВСКИЙ НПЗ\""
+    ],
+    "source_company_ids": [
+      "1026402483810"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026402483810"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 43,
+    "reported_location_count": 43
+  },
+  {
+    "id": "org:inn:6439067450",
+    "name": "АО \"МЗ БАЛАКОВО\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6439067450",
+    "inn_raw": "6439067450",
+    "inn_status": "checksum_valid",
+    "ogrn": "1086439000152",
+    "aliases": [
+      "АО \"МЗ БАЛАКОВО\""
+    ],
+    "source_company_ids": [
+      "1086439000152"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1086439000152"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 41,
+    "reported_location_count": 41
+  },
+  {
+    "id": "org:inn:6450068585",
+    "name": "ООО \"ГАЗПРОМ МЕЖРЕГИОНГАЗ САРАТОВ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6450068585",
+    "inn_raw": "6450068585",
+    "inn_status": "checksum_valid",
+    "ogrn": "1036405021047",
+    "aliases": [
+      "ООО \"ГАЗПРОМ МЕЖРЕГИОНГАЗ САРАТОВ\""
+    ],
+    "source_company_ids": [
+      "1036405021047"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1036405021047"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 41,
+    "reported_location_count": 41
+  },
+  {
+    "id": "org:inn:6450924067",
+    "name": "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"НОВОУЗЕНСКИЙ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6450924067",
+    "inn_raw": "6450924067",
+    "inn_status": "checksum_valid",
+    "ogrn": "1076450002056",
+    "aliases": [
+      "ГУП СО \"ОБЛВОДОРЕСУРС\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"ВОСКРЕСЕНСКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"ДЕРГАЧЕВСКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"ДУХОВНИЦКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"ЕРШОВСКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"КАЛИНИНСКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"КРАСНОАРМЕЙСКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"НОВОУЗЕНСКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"ОЗИНСКИЙ\"",
+      "ФИЛИАЛ ГУП СО \"ОБЛВОДОРЕСУРС\" - \"ПУГАЧЕВСКИЙ\""
+    ],
+    "source_company_ids": [
+      "413457b0-8a32-11ec-aae7-550ed7335bbe",
+      "1076450002056",
+      "b74e8ea0-7fd2-11ea-86e7-69632329477c",
+      "14d515c0-7207-11ed-b0e8-91f5d381286a",
+      "41efb660-8096-11ea-afd9-3bfa22f2d66b",
+      "4ae59c90-7fc8-11ea-beda-736ab11edb0c",
+      "46c65960-a0cf-11ea-ad0b-e736a3d3ed84",
+      "417c7f50-a3ce-11ea-ac6f-1fdc17069750",
+      "17ea6e60-809a-11ea-b4c4-69632329477c",
+      "baa01440-807a-11ea-b68f-f3e0740405b3"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/413457b0-8a32-11ec-aae7-550ed7335bbe",
+      "https://trudvsem.ru/company/1076450002056",
+      "https://trudvsem.ru/company/b74e8ea0-7fd2-11ea-86e7-69632329477c",
+      "https://trudvsem.ru/company/14d515c0-7207-11ed-b0e8-91f5d381286a",
+      "https://trudvsem.ru/company/41efb660-8096-11ea-afd9-3bfa22f2d66b",
+      "https://trudvsem.ru/company/4ae59c90-7fc8-11ea-beda-736ab11edb0c",
+      "https://trudvsem.ru/company/46c65960-a0cf-11ea-ad0b-e736a3d3ed84",
+      "https://trudvsem.ru/company/417c7f50-a3ce-11ea-ac6f-1fdc17069750",
+      "https://trudvsem.ru/company/17ea6e60-809a-11ea-b4c4-69632329477c",
+      "https://trudvsem.ru/company/baa01440-807a-11ea-b68f-f3e0740405b3"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 41,
+    "reported_location_count": 41
+  },
+  {
+    "id": "org:inn:6449939975",
+    "name": "МУП \"ЭНГЕЛЬС-ВОДОКАНАЛ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6449939975",
+    "inn_raw": "6449939975",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401986654",
+    "aliases": [
+      "МУП \"ЭНГЕЛЬС-ВОДОКАНАЛ\""
+    ],
+    "source_company_ids": [
+      "1026401986654"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401986654"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 34,
+    "reported_location_count": 34
+  },
+  {
+    "id": "org:inn:6452024495",
+    "name": "ОСФР ПО САРАТОВСКОЙ ОБЛАСТИ",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6452024495",
+    "inn_raw": "6452024495",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026403348014",
+    "aliases": [
+      "ОСФР ПО САРАТОВСКОЙ ОБЛАСТИ"
+    ],
+    "source_company_ids": [
+      "1026403348014"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026403348014"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 34,
+    "reported_location_count": 34
+  },
+  {
+    "id": "org:inn:6446000506",
+    "name": "ГУЗ СО \"РТИЩЕВСКАЯ РБ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6446000506",
+    "inn_raw": "6446000506",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401896400",
+    "aliases": [
+      "ГУЗ СО \"РТИЩЕВСКАЯ РБ\""
+    ],
+    "source_company_ids": [
+      "1026401896400"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401896400"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 33,
+    "reported_location_count": 33
+  },
+  {
+    "id": "org:inn:7729314745",
+    "name": "ФИЛИАЛ ФЕДЕРАЛЬНОГО ГОСУДАРСТВЕННОГО БЮДЖЕТНОГО УЧРЕЖДЕНИЯ \"ЦЕНТРАЛЬНОЕ ЖИЛИЩНО-КОММУНАЛЬНОЕ УПРАВЛЕНИЕ\" МИНИСТЕРСТВА ОБОРОНЫ РОССИЙСКОЙ ФЕДЕРАЦИИ (ПО ЦЕНТРАЛЬНОМУ ВОЕННОМУ ОКРУГУ)",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "7729314745",
+    "inn_raw": "7729314745",
+    "inn_status": "checksum_valid",
+    "ogrn": "1027700430889",
+    "aliases": [
+      "ФИЛИАЛ ФЕДЕРАЛЬНОГО ГОСУДАРСТВЕННОГО БЮДЖЕТНОГО УЧРЕЖДЕНИЯ \"ЦЕНТРАЛЬНОЕ ЖИЛИЩНО-КОММУНАЛЬНОЕ УПРАВЛЕНИЕ\" МИНИСТЕРСТВА ОБОРОНЫ РОССИЙСКОЙ ФЕДЕРАЦИИ (ПО ВКС)",
+      "ФИЛИАЛ ФЕДЕРАЛЬНОГО ГОСУДАРСТВЕННОГО БЮДЖЕТНОГО УЧРЕЖДЕНИЯ \"ЦЕНТРАЛЬНОЕ ЖИЛИЩНО-КОММУНАЛЬНОЕ УПРАВЛЕНИЕ\" МИНИСТЕРСТВА ОБОРОНЫ РОССИЙСКОЙ ФЕДЕРАЦИИ (ПО РВСН)",
+      "ФИЛИАЛ ФЕДЕРАЛЬНОГО ГОСУДАРСТВЕННОГО БЮДЖЕТНОГО УЧРЕЖДЕНИЯ \"ЦЕНТРАЛЬНОЕ ЖИЛИЩНО-КОММУНАЛЬНОЕ УПРАВЛЕНИЕ\" МИНИСТЕРСТВА ОБОРОНЫ РОССИЙСКОЙ ФЕДЕРАЦИИ (ПО ЦЕНТРАЛЬНОМУ ВОЕННОМУ ОКРУГУ)"
+    ],
+    "source_company_ids": [
+      "ca16ecc0-8381-11e8-9d7a-736ab11edb0c",
+      "f7b2cbb0-8300-11ea-a783-239861b1f67b",
+      "3186b800-b4f1-11e7-ab3d-ef76bd2a03c1"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/ca16ecc0-8381-11e8-9d7a-736ab11edb0c",
+      "https://trudvsem.ru/company/f7b2cbb0-8300-11ea-a783-239861b1f67b",
+      "https://trudvsem.ru/company/3186b800-b4f1-11e7-ab3d-ef76bd2a03c1"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 33,
+    "reported_location_count": 33
+  },
+  {
+    "id": "org:inn:6406000387",
+    "name": "ГУЗ СО \"БАЛАШОВСКАЯ РБ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6406000387",
+    "inn_raw": "6406000387",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401587508",
+    "aliases": [
+      "ГУЗ СО \"БАЛАШОВСКАЯ РБ\""
+    ],
+    "source_company_ids": [
+      "1026401587508"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401587508"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 31,
+    "reported_location_count": 31
+  },
+  {
+    "id": "org:inn:6441002482",
+    "name": "ГУЗ СО \"ВОЛЬСКАЯ РБ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6441002482",
+    "inn_raw": "6441002482",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026401679479",
+    "aliases": [
+      "ГУЗ СО \"ВОЛЬСКАЯ РБ\""
+    ],
+    "source_company_ids": [
+      "1026401679479"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026401679479"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 30,
+    "reported_location_count": 30
+  },
+  {
+    "id": "org:inn:6453010110",
+    "name": "ООО \"ГАЗПРОМ ТРАНСГАЗ САРАТОВ\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6453010110",
+    "inn_raw": "6453010110",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026403049815",
+    "aliases": [
+      "ООО \"ГАЗПРОМ ТРАНСГАЗ САРАТОВ\"",
+      "УПРАВЛЕНИЕ ТЕХНОЛОГИЧЕСКОГО ТРАНСПОРТА И СПЕЦИАЛЬНОЙ ТЕХНИКИ"
+    ],
+    "source_company_ids": [
+      "3ff0af00-139c-11f1-b84b-0dca0358a466",
+      "a92fd680-9ba0-11ec-b31b-550ed7335bbe"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/3ff0af00-139c-11f1-b84b-0dca0358a466",
+      "https://trudvsem.ru/company/a92fd680-9ba0-11ec-b31b-550ed7335bbe"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 30,
+    "reported_location_count": 30
+  },
+  {
+    "id": "org:inn:6451117330",
+    "name": "ГУЗ \"СОИКБ ИМЕНИ Н.Р. ИВАНОВА\"",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6451117330",
+    "inn_raw": "6451117330",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026402498528",
+    "aliases": [
+      "ГУЗ \"СОИКБ ИМЕНИ Н.Р. ИВАНОВА\""
+    ],
+    "source_company_ids": [
+      "1026402498528"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026402498528"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 29,
+    "reported_location_count": 29
+  },
+  {
+    "id": "org:inn:6455005067",
+    "name": "ТФОМС САРАТОВСКОЙ ОБЛАСТИ",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "6455005067",
+    "inn_raw": "6455005067",
+    "inn_status": "checksum_valid",
+    "ogrn": "1026403672591",
+    "aliases": [
+      "ТФОМС САРАТОВСКОЙ ОБЛАСТИ"
+    ],
+    "source_company_ids": [
+      "1026403672591"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1026403672591"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 29,
+    "reported_location_count": 29
+  },
+  {
+    "id": "org:inn:2312233082",
+    "name": "КРАСНОДАРСКОЕ ВЫСШЕЕ ВОЕННОЕ АВИАЦИОННОЕ УЧИЛИЩЕ ЛЕТЧИКОВ ИЛИ КВВАУЛ",
+    "name_status": "employer_label_from_source_not_verified_legal_name",
+    "inn": "2312233082",
+    "inn_raw": "2312233082",
+    "inn_status": "checksum_valid",
+    "ogrn": "1153668046509",
+    "aliases": [
+      "КРАСНОДАРСКОЕ ВЫСШЕЕ ВОЕННОЕ АВИАЦИОННОЕ УЧИЛИЩЕ ЛЕТЧИКОВ ИЛИ КВВАУЛ"
+    ],
+    "source_company_ids": [
+      "1153668046509"
+    ],
+    "source_urls": [
+      "https://trudvsem.ru/company/1153668046509"
+    ],
+    "source_id": "trudvsem",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "region_id": "RU-SAR",
+    "region_scope": "has_vacancies_in_region_not_necessarily_registered_here",
+    "vacancy_count": 28,
+    "reported_location_count": 28
+  }
+]

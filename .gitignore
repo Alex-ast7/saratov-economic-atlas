@@ -1,0 +1,25 @@
+# Local environment and editor state
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Local source archives and intermediate datasets
+/data/raw/
+/data/processed/
+/data/checks/
+/output/
+
+# Generated website; rebuild from tracked site/data
+/site/dist/
+/site/.openai/
+node_modules/

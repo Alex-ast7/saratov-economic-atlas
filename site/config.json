@@ -1,0 +1,15 @@
+{
+  "title": "Экономический атлас Саратовской области",
+  "region_id": "RU-SAR",
+  "data_manifest": "data/manifest.json",
+  "navigation": [
+    {"id": "overview", "label": "Обзор области"},
+    {"id": "map", "label": "Карта и предприятия"},
+    {"id": "labor", "label": "Рынок труда"},
+    {"id": "budget", "label": "Бюджет"},
+    {"id": "investments", "label": "Инвестиции"},
+    {"id": "sources", "label": "Данные и методика"}
+  ],
+  "map_attribution": "© OpenStreetMap contributors",
+  "map_attribution_url": "https://www.openstreetmap.org/copyright"
+}

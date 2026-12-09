@@ -1,0 +1,38 @@
+[
+  {
+    "id": "trudvsem",
+    "name": "Работа России",
+    "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/6400000000000",
+    "snapshot_id": "trudvsem-20261208T184646Z",
+    "collection_started_at": "2026-12-08T18:46:46+00:00",
+    "collection_finished_at": "2026-12-08T19:10:38+00:00",
+    "status": "partial",
+    "reported_totals": [
+      7374
+    ],
+    "records_collected": 7360,
+    "limitations": [
+      "Объявления одного источника, не весь рынок труда",
+      "Сбор за интервал времени; состав и порядок объявлений могут меняться",
+      "Координаты работодателей не проверены на местности"
+    ]
+  },
+  {
+    "id": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "acquisition_url": "https://overpass-api.de/api/interpreter",
+    "snapshot_id": "osm-20261208T185308Z",
+    "source_timestamp": "2026-12-08T18:52:35Z",
+    "status": "complete_selected_categories",
+    "method": "overpass_selected_categories",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "limitations": [
+      "Выбранные категории, не полный реестр предприятий",
+      "OSM может содержать пропуски, дубли площадок и устаревшие объекты",
+      "Центр границ полигона не равен точному адресу входа"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153bb7">
+  <meta name="description" content="Экономический атлас Саратовской области: карта предприятий, работодатели и вакансии на открытых данных.">
+  <title>Саратовская область · Экономический атлас</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./design.css">
+  <script defer src="./vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#overview" aria-label="Экономический атлас, обзор"><img src="./favicon.svg" alt="" width="42" height="42"><span><b>Атлас<span class="brand-period">.</span></b><small>Экономика региона</small></span></a>
+    <div class="region-label"><span>РЕГИОН 64</span><strong>Саратовская область</strong><small>Исследуем экономику в пространстве</small></div>
+    <nav aria-label="Основная навигация" id="nav"></nav>
+    <div class="sidebar-bottom"><span class="edition">САРАТОВСКАЯ ОБЛАСТЬ</span><p>Регион.<br>Связи. Данные.</p><a href="#sources">Источники и методика</a></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" id="menu-button" aria-label="Открыть меню" aria-expanded="false"></button>
+      <div class="breadcrumb"><span>Экономический атлас</span><span class="crumb-divider">/</span><b id="crumb">Обзор области</b></div>
+      <div class="top-meta"><span class="version">Открытые данные</span></div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div id="loading" class="loading"><span class="loading-logo">64</span><h1>Саратовская область</h1><p id="loading-status" role="status">Подключаем предприятия и рынок труда…</p><div class="loading-line"></div></div>
+      <div id="app" hidden>
+        <section class="page-heading"><div class="heading-copy"><div class="eyebrow" id="eyebrow">ЭКОНОМИКА РЕГИОНА</div><h1 id="page-title">Саратовская область</h1><p id="page-description"></p><div class="hero-actions" id="hero-actions" hidden><a class="button primary" href="#map">Исследовать карту</a><a class="button hero-secondary" href="#labor">Рынок труда</a></div></div><div id="hero-art" hidden></div><a class="button subtle" href="#sources" id="heading-source"></a></section>
+        <form class="global-filters" id="global-filters" role="search">
+          <label class="search-box"><span id="search-icon"></span><input id="search" type="search" placeholder="Предприятие, профессия или адрес" aria-label="Поиск по предприятию, профессии или адресу" autocomplete="off"><kbd>/</kbd></label>
+          <label class="city-control"><span id="pin-icon"></span><select id="city" aria-label="Город"><option value="">Вся область</option></select></label>
+          <button type="button" class="button filter-reset" id="reset-filters" hidden>Сбросить</button>
+        </form>
+        <div id="filter-note" class="filter-note" aria-live="polite"></div>
+        <div id="view"></div>
+        <footer class="page-footer"><span>Экономический атлас · Саратовская область</span><a href="#sources">О данных и ограничениях</a><span>Открытые данные. Проверяемые выводы.</span></footer>
+      </div>
+    </main>
+  </div>
+  <dialog id="details" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
