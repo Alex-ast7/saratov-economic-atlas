@@ -1,25 +1,25 @@
 {
-  "id": "economy-20261208T195425Z",
-  "built_at": "2026-12-08T19:54:26+00:00",
+  "id": "economy-20261209T191847Z",
+  "built_at": "2026-12-09T19:18:48+00:00",
   "files": {
     "economy.json": {
-      "path": "economy-20261208T195425Z/economy.json",
-      "sha256": "a8f2dae565930b7fa0e7e10e10eff5fdf86a8f17be0f20fcc1549eefff5aadbc",
-      "bytes": 776874
+      "path": "economy-20261209T191847Z/economy.json",
+      "sha256": "cd5494b3b4a310cb836461a9cf299636a20352cf34305c8e58f587efda37d836",
+      "bytes": 776885
     },
     "budget_2025.json": {
-      "path": "economy-20261208T195425Z/budget_2025.json",
-      "sha256": "dade9bb677bb2a8bf6c960ce7e0445f6ec434b7b08cc0540a702e6f7380de759",
+      "path": "economy-20261209T191847Z/budget_2025.json",
+      "sha256": "cc7533f8530e9a2fa1aba372a1b179e66f90faee2ceb2bde7b5e11686e77703a",
       "bytes": 481526
     },
     "investment_projects.json": {
-      "path": "economy-20261208T195425Z/investment_projects.json",
-      "sha256": "1167bc487ef152ae375f8bbcc9bef01e242851df2b86893e2acf49545b3eb106",
-      "bytes": 265182
+      "path": "economy-20261209T191847Z/investment_projects.json",
+      "sha256": "eb1e35609033197d2ccfb3a54195b087262f2f5bb4c7bea09c3e512866d3a41b",
+      "bytes": 265193
     },
     "regional_indicators.json": {
-      "path": "economy-20261208T195425Z/regional_indicators.json",
-      "sha256": "139a472d71e918249cbb3fc89ffc7f1afc4b7256c28aab00dbb7756141a5b005",
+      "path": "economy-20261209T191847Z/regional_indicators.json",
+      "sha256": "7a9e2a405f2ab0d280812229a7622f63489437b5c8d379beae462e9ed05c3e10",
       "bytes": 3980
     }
   },

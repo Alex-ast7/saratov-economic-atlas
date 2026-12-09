@@ -324,7 +324,7 @@
     "jobs_completeness": "partial"
   },
   "latest_economy_dataset": {
-    "id": "economy-20261208T195425Z",
+    "id": "economy-20261209T191847Z",
     "manifest": "site/data/economy/manifest.json",
     "report": "docs/ECONOMY_DATA.md"
   }

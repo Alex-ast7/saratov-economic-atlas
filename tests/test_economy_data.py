@@ -7,6 +7,14 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from saratov_atlas.economy import kopecks, normalize_projects, parse_budget, district_name
 
 class EconomyDataTests(unittest.TestCase):
+    def test_duhovnitsky_aliases_share_one_territory_without_merging_projects(self):
+        row = {'A':'1','B':'Ферма','C':'Инвестор','D':'Духовницкий','E':'2021','F':'2028','G':'10','source_row':6}
+        rows, _ = normalize_projects([row, row | {'A':'2','B':'Цех','D':'Духовницкий район','source_row':7}], 'snapshot')
+        self.assertEqual(len(rows), 2)
+        self.assertEqual({tuple(p['territories']) for p in rows}, {('Духовницкий район',)})
+        self.assertEqual([p['location_text'] for p in rows], ['Духовницкий', 'Духовницкий район'])
+        self.assertEqual(district_name('  Духовницкий  '), 'Духовницкий район')
+
     def test_budget_amounts_preserve_cents_and_sign(self):
         self.assertEqual(kopecks('187823624606,24'),18782362460624)
         self.assertEqual(kopecks('-61 362 270,00'),-6136227000)

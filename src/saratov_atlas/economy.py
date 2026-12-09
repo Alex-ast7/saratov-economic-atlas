@@ -68,6 +68,8 @@ def xlsx_rows(path):
 def district_name(value):
     value = compact(value).replace("Пугачевский", "Пугачёвский").replace("Федоровский", "Фёдоровский")
     value = value.replace("Энгельский", "Энгельсский")
+    if value == "Духовницкий":
+        return "Духовницкий район"
     if "Саратов" in value and not "Саратовский" in value:
         return "Город Саратов"
     if value in ("-", "—", ""):

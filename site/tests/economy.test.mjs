@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {selectProjects,projectSummary,projectTerritories,budgetRows,budgetSummary,rubles} from '../economy-core.js';
-import {billions} from '../economy-ui.js';
+import {billions,percent,budgetPage} from '../economy-ui.js';
 const projects=[
   {id:'a',source_number:1,title:'Завод',investor:'ООО Тест',location_text:'Саратов, Татищевский',territories:['Город Саратов','Татищевский район'],start_year:2021,planned_end_year:2027,planned_jobs:20},
   {id:'b',source_number:2,title:'Ферма',investor:'Другой',location_text:'Энгельсский',territories:['Энгельсский район'],start_year:2024,planned_end_year:2026,planned_jobs:null},
@@ -33,9 +33,21 @@ test('exact cents export does not round large totals or refund amounts',()=>{
 test('small nonzero budget amounts do not display as zero billions',()=>{
   assert.notEqual(billions(100),'0');assert.notEqual(billions(-100),'0');assert.equal(billions(0),'0');
 });
+test('percentage rounding suppresses negative zero and preserves negative shares',()=>{
+  assert.equal(percent(-0.0000039),'0');assert.equal(percent(-0),'0');assert.equal(percent(0),'0');
+  assert.equal(percent(-0.006),'-0,01');assert.equal(percent(-1.234),'-1,23');
+  assert.equal(percent(1.234),'1,23');assert.equal(percent(-0.04,1),'0');
+});
 const root=new URL('../data/economy/',import.meta.url);
 const manifest=JSON.parse(fs.readFileSync(new URL('manifest.json',root),'utf8'));
 const economy=JSON.parse(fs.readFileSync(new URL(manifest.files['economy.json'].path,root),'utf8'));
+test('income table keeps tiny refund amounts without rendering a negative zero percent',()=>{
+  const ui={escape:String,fmt:String,icon:()=>'',metric:()=>'',sectionTitle:()=>'',note:()=>'',sourceLink:()=>''};
+  const html=budgetPage(economy,{budgetTab:'income',budgetDetails:false},ui);
+  const tinyRefund=economy.budget.income_groups.find(row=>row.amount_kopecks<0&&Math.abs(row.amount_kopecks/economy.budget.income_kopecks*100)<0.005);
+  assert.ok(tinyRefund);assert.ok(html.includes(billions(tinyRefund.amount_kopecks)));
+  assert.ok(html.includes('<td class="number">0%</td>'));assert.ok(!html.includes('>-0%</td>'));
+});
 test('real enacted budget reconciles without summing nested rows twice',()=>{
   const b=economy.budget,s=budgetSummary(b);
   assert.equal(b.expense_sections.length,14);assert.equal(s.deficit,b.deficit_kopecks);
@@ -53,4 +65,9 @@ test('full register has unique records with traceable source rows',()=>{
   assert.equal(economy.projects.length,239);assert.equal(new Set(economy.projects.map(p=>p.id)).size,239);
   assert.equal(economy.projects.filter(p=>p.planned_jobs===null).length,96);
   assert.ok(economy.projects.every(p=>p.source_locator&&p.status_period==='III квартал 2026'&&p.organization_id===null));
+});
+test('Duhovnitsky district filter includes both projects under one canonical territory',()=>{
+  assert.equal(selectProjects(economy.projects,{district:'Духовницкий район'}).length,2);
+  assert.ok(economy.projects.every(p=>!p.territories.includes('Духовницкий')));
+  assert.equal(projectSummary(economy.projects).territories,33);
 });
